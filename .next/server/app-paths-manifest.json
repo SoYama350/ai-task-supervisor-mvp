@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/api/admin/export/route": "app/api/admin/export/route.js",
+  "/api/admin/feature-flags/route": "app/api/admin/feature-flags/route.js",
+  "/api/admin/stats/route": "app/api/admin/stats/route.js",
+  "/api/ai/prioritize/route": "app/api/ai/prioritize/route.js",
+  "/api/ai/suggest/route": "app/api/ai/suggest/route.js",
+  "/api/cron/sustainability/route": "app/api/cron/sustainability/route.js",
+  "/api/feedback/csat/route": "app/api/feedback/csat/route.js",
+  "/api/sustainability/route": "app/api/sustainability/route.js",
+  "/api/tasks/[id]/route": "app/api/tasks/[id]/route.js",
+  "/api/tasks/route": "app/api/tasks/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/signup/page": "app/signup/page.js",
+  "/login/page": "app/login/page.js"
+}
